@@ -1,11 +1,17 @@
-# Hi, I'm Rehaan
+<!-- The images are drawn in the style of https://ignrean.github.io. Sources: design/render.html (rebuild with design/render.sh). -->
 
-Software engineering student on the Sunway University & Lancaster University dual degree, graduating August 2027.
-**Looking for a software engineering internship, 25 Jan – 23 Apr 2027.**
+<p align="center">
+  <a href="https://ignrean.github.io"><img src="assets/banner.jpg" width="100%" alt="Hi, I'm Rehaan. Software engineering student at Sunway University and Lancaster University, looking for an internship from 25 Jan to 23 Apr 2027."></a>
+</p>
 
-[Portfolio](https://ignrean.github.io) · [Resume (PDF)](https://ignrean.github.io/Rehaan_Mohammed_SWE_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rehaan-mohiuddin-mohammed/) · [Email](mailto:rehaanmohiuddinmohammed@gmail.com)
+<p align="center">
+  <a href="https://ignrean.github.io"><img src="assets/btn-portfolio.png" height="48" alt="My portfolio"></a>
+  <a href="https://ignrean.github.io/Rehaan_Mohammed_SWE_Resume.pdf"><img src="assets/btn-resume.png" height="48" alt="My resume (PDF)"></a>
+  <a href="https://www.linkedin.com/in/rehaan-mohiuddin-mohammed/"><img src="assets/btn-linkedin.png" height="48" alt="LinkedIn"></a>
+  <a href="mailto:rehaanmohiuddinmohammed@gmail.com"><img src="assets/btn-email.png" height="48" alt="Say hi by email"></a>
+</p>
 
-## About me
+<img src="assets/h-about.png" height="56" alt="About me">
 
 I'm a Software Engineering student pursuing a dual degree at Sunway University and Lancaster University. With a 3.64 CGPA and four Dean's List recognitions so far, I'm all about building practical, well-engineered software, and I'm currently looking for a software engineering internship from 25 Jan to 23 Apr 2027.
 
@@ -13,19 +19,21 @@ Python and SQL are where I feel most at home, though I'm always down to pick up 
 
 When I'm not writing code or prepping for exams, I'm usually tinkering with my PC setup, hosting a private Minecraft server for friends, or keeping up with Formula 1 and endurance racing. Away from the screen, you'll probably find me at the gym, experimenting with new one-pot recipes, or out on a hiking trail.
 
-## Projects
+<img src="assets/h-projects.png" height="56" alt="Projects">
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Keyboard visualizer](https://github.com/ignRean/predator-keyboard-visualizer) | Turns whatever is playing into light on my laptop's 4-zone RGB keyboard, with FFT bands and beat detection | Python, NumPy, WASAPI, OpenRGB |
-| [PyTodo](https://pytodo.netlify.app) | A to-do list where tasks expire at midnight; Python running in the browser, offline first, synced through Supabase | Python, Pyodide, xterm.js, Supabase |
-| [H.A.N.D.](https://github.com/ignRean/H.O.M-hand_operated_mouse) | Move and click the mouse with hand gestures through a webcam | Python, OpenCV, MediaPipe |
-| [MongoDB vs Oracle](https://github.com/ignRean/Database-Benchmarking) | The benchmark behind a co-authored IEEE-format paper: full scans vs B-tree indexes, aggregation pipelines vs joins | MongoDB, Oracle, PL/SQL |
-| Repwise *(in progress, private)* | A Flutter workout tracker for Android and iOS, built with a teammate | Flutter, Dart, Drift |
-| Bantuan *(coursework, private)* | A ScalaFX desktop app for distributing cash aid, checked by 18 ScalaTest specs | Scala 3, ScalaFX |
+<p align="center">
+  <a href="https://github.com/ignRean/predator-keyboard-visualizer"><img src="assets/card-keyboard.jpg" width="32%" alt="Keyboard visualizer: turns music into light on a 4-zone RGB keyboard. Python, NumPy, WASAPI, OpenRGB."></a>
+  <a href="https://pytodo.netlify.app"><img src="assets/card-pytodo.jpg" width="32%" alt="PyTodo: a to-do list where tasks expire at midnight, Python in the browser via Pyodide, synced through Supabase."></a>
+  <a href="https://github.com/ignRean/H.O.M-hand_operated_mouse"><img src="assets/card-hand.jpg" width="32%" alt="H.A.N.D.: move the mouse with hand gestures through a webcam. Python, OpenCV, MediaPipe."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ignRean/Database-Benchmarking"><img src="assets/card-benchmark.jpg" width="32%" alt="MongoDB vs Oracle: the benchmark behind a co-authored IEEE-format paper."></a>
+  <img src="assets/card-repwise.jpg" width="32%" alt="Repwise (in progress, private): a Flutter workout tracker for Android and iOS, built with a teammate.">
+  <img src="assets/card-bantuan.jpg" width="32%" alt="Bantuan (coursework, private): a ScalaFX cash-aid distribution app checked by 18 ScalaTest specs.">
+</p>
 
-## Skills
+<img src="assets/h-skills.png" height="56" alt="Skills">
 
-**Languages:** Python, SQL & PL/SQL, Java, Scala, Dart, JavaScript, Bash
-**Frameworks:** Flutter, Pyodide, xterm.js, ScalaFX, OpenCV, MediaPipe, NumPy
+**Languages:** Python, SQL & PL/SQL, Java, Scala, Dart, JavaScript, Bash<br>
+**Frameworks:** Flutter, Pyodide, xterm.js, ScalaFX, OpenCV, MediaPipe, NumPy<br>
 **Data and tools:** PostgreSQL (Supabase), Oracle, MongoDB, SQLite, Git, Linux, sbt, Maven, Tailscale
